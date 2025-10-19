@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Martin Luther King Jr. — Lección interactiva</title>
+  <meta name="description" content="Página interactiva y responsive sobre Martin Luther King Jr. — biografía, logros, citas y quiz con ranking local." />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">
+        <img src="img/mlk.jpg" alt="Logo MLK" />
+        <div>
+          <div style="font-weight:800;font-style:italic">Martin Luther King Jr.</div>
+          <div style="font-size:12px;color:var(--muted)">Lección interactiva — Vida, logros y más</div>
+        </div>
+      </div>
+      <nav class="nav-links" aria-label="Menú principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#biografia">Biografía</a>
+        <a href="#logros">Logros</a>
+        <a href="#citas">Citas</a>
+        <a href="#legado">Legado</a>
+        <a href="#quiz" class="pill">Quiz</a>
+      </nav>
+      <button class="hamburger" id="menuBtn" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="inicio" class="hero reveal">
+      <div class="card">
+        <h1>Bienvenidos a la historia de Martin Luther King Jr.</h1>
+        <p class="muted">Un viaje cercano por la vida de un hombre que cambió la historia con su voz y sus actos.</p>
+        <button class="btn btn-start" id="startBtn">Comenzar ▼</button>
+      </div>
+      <aside class="card portrait" style="height:360px">
+        <img id="mlkImage" src="img/mlk.jpg" alt="Martin Luther King Jr." loading="lazy" />
+      </aside>
+    </section>
+
+    <section id="biografia" class="reveal">
+      <div class="section-title">
+        <h2>Biografía</h2>
+        <p>Sus inicios, educación y liderazgo.</p>
+      </div>
+      <p>Martin Luther King Jr. nació el 15 de enero de 1929 en Atlanta, Georgia. Fue pastor, activista y uno de los líderes más importantes del movimiento por los derechos civiles en Estados Unidos...</p>
+    </section>
+
+    <section id="logros" class="reveal">
+      <div class="section-title">
+        <h2>Logros destacados</h2>
+        <p>Sus contribuciones al cambio social.</p>
+      </div>
+      <ul>
+        <li>Premio Nobel de la Paz (1964)</li>
+        <li>Organizó la marcha sobre Washington (1963)</li>
+        <li>Promovió la Ley de Derechos Civiles (1964)</li>
+      </ul>
+    </section>
+
+    <section id="citas" class="reveal">
+      <div class="section-title">
+        <h2>Citas célebres</h2>
+      </div>
+      <blockquote>“La oscuridad no puede expulsar a la oscuridad; solo la luz puede hacerlo. El odio no puede expulsar al odio; solo el amor puede hacerlo.”</blockquote>
+      <blockquote>“Tengo un sueño de que un día esta nación se levantará y vivirá el verdadero significado de su credo.”</blockquote>
+    </section>
+
+    <section id="legado" class="reveal">
+      <div class="section-title">
+        <h2>Legado</h2>
+      </div>
+      <p>El impacto de Martin Luther King Jr. trasciende generaciones. Su mensaje de igualdad, amor y resistencia pacífica sigue inspirando movimientos sociales alrededor del mundo.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Lección interactiva — Creado por FATSA</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
